@@ -2,10 +2,10 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
-    title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
+   url: "https://itsreallysage.fyi/",
+   title: "It's Really Sage",
+description: "A blog about all things green and all things tech, from greener everyday habits to tech tips and tools worth trying.",
+    author: "Dera A",
     profile: "https://satna.ing",
     ogImage: "default-og.jpg",
     lang: "en",
