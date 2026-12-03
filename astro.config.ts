@@ -76,6 +76,20 @@ export default defineConfig({
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
     },
+    {
+  name: "Caveat Brush",
+  cssVariable: "--font-caveat-brush",
+  provider: fontProviders.google(),
+  weights: [400],
+  styles: ["normal"],
+},
+    {
+  name: "Sacramento",
+  cssVariable: "--font-sacramento",
+  provider: fontProviders.google(),
+  weights: [400],
+  styles: ["normal"],
+},
   ],
   env: {
     schema: {
