@@ -29,10 +29,17 @@ description: "A blog about all things green and all things tech, from greener ev
     toc: true,
   },
   socials: [
-    { name: "github",   url: "https://github.com/satnaing/astro-paper" },
-    { name: "x",        url: "https://x.com/username" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
-    { name: "mail",     url: "mailto:yourmail@gmail.com" },
+   {
+  name: "github",
+  url: "https://github.com/codetaru",
+  linkTitle: "Code Taru on GitHub",
+},
+    { name: "linkedin", url: "https://www.linkedin.com/in/derricka-allen-886668218/", linkTitle: "Derricka Allen on LinkedIn", },
+    {
+  name: "instagram",
+  url: "https://www.instagram.com/code.taru/",
+  linkTitle: "@code.taru — my tech page on Instagram",
+},
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },
