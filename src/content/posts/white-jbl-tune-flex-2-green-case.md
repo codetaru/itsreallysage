@@ -25,6 +25,6 @@ And yes, I got a **green case** for them. The case just so happens to have a dan
 
 Once they arrive, I’ll see how they feel during a regular workday. I'm especially excited since these have a similar fit to the classic wired earphones Samsung used to include in their earlier galaxy versions.
 
-Do you have a favorite type of earbud or headphone? If so, how many replacement pairs did you buy from that brand. 
+Do you have a favorite type of earbud or headphone? If so, how many replacement pairs did you buy from that brand? 
 
-Skullcandy is my OG headphone dealer!
+**Skullcandy** is THE **OG** headphone dealer!
