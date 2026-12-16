@@ -1,3 +1,4 @@
+---
 title: "Office 365 at Work, Explained Simply"
 author: "Derricka Allen"
 pubDatetime: 2026-12-16T13:00:00-06:00
