@@ -17,6 +17,6 @@ My commute was another story. I got stuck behind three people going 30 in a 55, 
 
 Christmas is next week, and we’ve all just got to get through these last few workdays before the holiday. If your morning gets away from you, take a minute to reset when you can. You don’t have to wait until tomorrow to start fresh.
 
-And yes, I still kept the green theme. Green hoodie, green shoes, green glasses, a matching green scrunchie, my green bag, and my green **64-ounce TAL bottle**. The post might be about Apricot and Coconut, but the outfit got the memo. 💚
+And yes, I still kept the green theme. Green hoodie, green shoes, green glasses, a matching green scrunchie, my green bag, and my green **64-ounce TAL bottle**. 
 
 **What’s your favorite Red Bull flavor? And would you try the new Pistachio Berry?**
