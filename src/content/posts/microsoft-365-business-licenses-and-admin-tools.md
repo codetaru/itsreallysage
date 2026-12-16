@@ -1,7 +1,3 @@
-Save this as **`microsoft-365-business-licenses-and-admin-tools.md`** in [`src/content/posts/`](https://github.com/codetaru/itsreallysage/tree/main/src/content/posts). I checked the plan differences and admin portal details against Microsoft’s documentation. [microsoft.com](https://www.microsoft.com/en-us/microsoft-365/business/with-teams-plans-and-pricing?utm_source=chatgpt.com)
-
-```markdown
----
 title: "Office 365 at Work, Explained Simply"
 author: "Derricka Allen"
 pubDatetime: 2026-12-16T13:00:00-06:00
