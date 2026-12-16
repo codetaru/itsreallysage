@@ -9,7 +9,7 @@ description: "A blog about all things green and all things tech, from greener ev
     profile: "https://satna.ing",
     ogImage: "default-og.jpg",
     lang: "en",
-    timezone: "Asia/Bangkok",
+   timezone: "America/Chicago",
     dir: "ltr",
   },
   posts: {
