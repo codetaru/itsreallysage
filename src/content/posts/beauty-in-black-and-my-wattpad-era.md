@@ -4,7 +4,7 @@ author: "Derricka Allen"
 pubDatetime: 2026-12-17T12:00:00-06:00
 description: "I started Beauty in Black, finished a vampire audiobook, and may be one Matcha Kindle away from a Wattpad-era comeback."
 featured: false
-draft: true
+draft: false
 tags:
   - entertainment
   - books
