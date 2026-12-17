@@ -4,7 +4,7 @@ author: "Derricka Allen"
 pubDatetime: 2026-12-17T09:00:00-06:00
 description: "A reflection on sharing parts of my life, keeping some things private, and carrying professionalism beyond the workplace."
 featured: false
-draft: true
+draft: false
 tags:
   - personal-growth
   - professionalism
