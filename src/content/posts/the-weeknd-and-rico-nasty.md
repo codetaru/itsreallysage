@@ -4,7 +4,7 @@ author: "Derricka Allen"
 pubDatetime: 2026-12-18T09:00:00-06:00
 description: "I’ve loved The Weeknd since I was 11, met Rico Nasty in St. Louis this year, and still reach for rap and trap first."
 featured: false
-draft: true
+draft: false
 tags:
   - music
   - personal
