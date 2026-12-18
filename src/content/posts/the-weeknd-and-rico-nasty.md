@@ -17,7 +17,7 @@ I’ve never really been a posters-and-wallpapers kind of girl. My version of be
 
 And this year, I actually **met Rico Nasty** when she came to St. Louis. I still love getting to say that. Rap and trap are where I go when I want energy, and Rico brings exactly the kind I’m looking for-plus were both taurus. She just gets it. Getting to meet my favorite rapper in person was a big highlight in my year.
 
-As for The Weeknd, I already know how that’s going to go. **When tech gets me the type of money I need to see The Weeknd, he will see me too.** I’ve waited this long. I’ll make a week out of it-might need my passport to attend.
+As for The Weeknd, I already know how that’s going to go. **When tech gets me the type of money I need to see The Weeknd, he will see me too.** I’ve waited this long. I’ll make a week out of it AND kindaaa....might need my passport to attend.
 
 **Who’s the artist you’ve loved the longest, and who would you drop everything to see live?**
 
