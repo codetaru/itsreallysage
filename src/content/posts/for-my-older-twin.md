@@ -13,6 +13,14 @@ tags:
 
 My aunt and I are both members of **Crash Out Recovery**. If you know, you know. And if you don’t, just know we’re two stubborn Tauruses who can laugh about it later. She’s my older twin, and the rich auntie vibes are still at 100%.
 
+<img
+  src="/for-my-aunt/yorkie-g-walk.gif"
+  alt="G the Yorkie strolls across the page in her little tweed jacket."
+  width="420"
+  height="98"
+  style="display: block; width: min(100%, 420px); height: auto; margin: 0 auto 1rem;"
+/>
+
 But let me be serious for a second. **My aunt CAME TO SEE ME GRADUATE college this year.** She knows where I come from and what it took for me to get there. Having her there meant a lot because she knew what that day meant to me without me having to explain it.
 
 Now I get to work in tech and actually show off some of the skills I went to school for. Of course I was going to make her a little webpage. She came to cheer me on when I graduated, and this is me getting to say, “Look what I can do now, Auntie.” That’s my champion right there.
