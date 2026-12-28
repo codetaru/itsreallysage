@@ -15,7 +15,7 @@ I wore the green hoodie my aunt got me to work today. It says **overstimulated**
 I spent Christmas with her and her son, and we had catered Chipotle. Honestly, catered Chipotle for Christmas works for me. I spent the rest of the weekend bedrotting, which was exactly what I felt like doing.
 
 <img
-  src="/kawaii-burrito-bowl.gif"
+  src="/burrito-bowl.gif"
   alt="A cartoon burrito bowl fills up with toppings"
   width="180"
   height="180"
