@@ -4,7 +4,7 @@ author: "Derricka Allen"
 pubDatetime: 2026-12-29T09:00:00-06:00
 description: "Simple ways that i'm getting into my grownup softgirl era."
 featured: false
-draft: true
+draft: false
 tags:
  - skincare
   - daily-life
